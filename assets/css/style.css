@@ -177,11 +177,11 @@ p{margin:0 0 1.1em}
 .credit a{color:var(--clay);text-decoration:underline;text-underline-offset:2px}
 
 /* ---------- motion ---------- */
-[data-reveal]{opacity:0;transform:translateY(22px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
-[data-reveal].is-in{opacity:1;transform:none}
+.js [data-reveal]{opacity:0;transform:translateY(22px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js [data-reveal].is-in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  [data-reveal]{opacity:1;transform:none;transition:none}
+  .js [data-reveal]{opacity:1;transform:none;transition:none}
   .slide img,.slide.is-on img{transform:none;transition:none}
   .scroll-cue span{animation:none}
   .card-media img,.gal img,.strip img{transition:none}

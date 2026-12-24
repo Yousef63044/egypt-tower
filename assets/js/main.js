@@ -48,6 +48,8 @@
 
   /* reveal on scroll */
   var items = Array.prototype.slice.call(document.querySelectorAll('[data-reveal]'));
+  // failsafe: never leave content invisible if the observer never fires
+  setTimeout(function(){ items.forEach(function(el){ el.classList.add('is-in'); }); }, 2500);
   if (!('IntersectionObserver' in window) || reduce) {
     items.forEach(function (el) { el.classList.add('is-in'); });
   } else {
