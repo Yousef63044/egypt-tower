@@ -215,3 +215,10 @@ p{margin:0 0 1.1em}
 .tl p{margin:0;font-size:.94rem;color:#3b342a;max-width:60ch}
 @media(min-width:800px){.tl li{grid-template-columns:150px 1fr;gap:18px;align-items:baseline;padding-inline-start:0;padding-inline-end:0;padding-bottom:26px}
 .tl li::before,.tl li::after{display:none}.tl::before{display:none}}
+
+/* ---------- responsive safety net: nothing may exceed the viewport ---------- */
+html,body{max-width:100%;overflow-x:hidden}
+img,video,iframe,svg,canvas{max-width:100%}
+img,video{height:auto}
+:where(div,section,article,figure,main,header,footer,nav,ul,ol,li,form,fieldset){min-width:0}
+:where(.wrap,.container,.prose,.hero-in,.grid,.split,.city,.card,.row,.flex){max-width:100%}
